@@ -1,29 +1,76 @@
 <h1 align="center">Hi 👋, I'm Musab Khan</h1>
-<h3 align="center">Turning data into insights — passionate about Data Science & Machine Learning</h3>
+<h3 align="center">Data Scientist & ML Practitioner | Turning Complex Data into Actionable Insights</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=musabkhanpy" alt="musabkhanpy" /></a> </p>
+<p align="left">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=musabkhanpy" alt="musabkhanpy" />
+  </a>
+</p>
 
-- 🔭 I’m currently working on **Data Analysis Project with Pandas & NumPy**
+- 🔭 I’m currently building **End-to-End Machine Learning Pipelines, NLP Apps & Interactive BI Dashboards**
+- 🌱 I’m currently exploring **Deep Learning (Neural Networks, CNNs, RNNs & Transformers)**
+- 🧠 Strong foundation in **Machine Learning (Regression, Classification, Bagging, Boosting, PCA, Feature Engineering)** & **Mathematical Foundations (Probability, Statistics, Linear Algebra, Calculus)**
+- 💬 Ask me about **Python | OOP | SQL | Pandas | NumPy | Scikit-Learn | FastAPI | Power BI**
+- 📫 How to reach me: **musabkhan068cs@gmail.com**
+- ⚡ Fun fact: **I started teaching programming while still learning it—and ended up loving both!**
 
-- 🌱 I’m currently learning **Data Analysis |Machine Learning |Statistical Mathematics**
-
-- 💬 Ask me about **PYTHON|OOP|PANDAS|NUMPY**
-
-- 📫 How to reach me **musabkhan068cs@gmail.com**
-
-- ⚡ Fun fact **I started teaching programming while still learning it and ended up loving both!**
+---
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/musab-khanpy/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/musab-khanpy/" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/musabkhan207/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/musabkhan207/" height="30" width="40" /></a>
+  <a href="https://www.linkedin.com/in/musab-khanpy/" target="blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Musab Khan LinkedIn" height="30" width="40" />
+  </a>
+  <a href="https://www.instagram.com/musabkhan207/" target="blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Musab Khan Instagram" height="30" width="40" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=musabkhanpy&show_icons=true&locale=en&layout=compact" alt="musabkhanpy" /></p>
+<h3 align="left">Tech Stack & Data Science Toolkit:</h3>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=musabkhanpy&show_icons=true&locale=en" alt="musabkhanpy" /></p>
+**Languages & Databases**
+<p align="left">
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="SQL" />
+  <img src="https://shields.io" alt="MySQL" />
+  <img src="https://shields.io" alt="Oracle" />
+  <img src="https://shields.io" alt="C++" />
+  <img src="https://shields.io" alt="C" />
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=musabkhanpy&" alt="musabkhanpy" /></p>
+**Data Analysis, Visualization & BI**
+<p align="left">
+  <img src="https://shields.io" alt="Pandas" />
+  <img src="https://shields.io" alt="NumPy" />
+  <img src="https://shields.io" alt="Matplotlib" />
+  <img src="https://shields.io" alt="Seaborn" />
+  <img src="https://shields.io" alt="Plotly" />
+  <img src="https://shields.io" alt="Power BI" />
+</p>
+
+**Machine Learning, APIs & Tools**
+<p align="left">
+  <img src="https://shields.io" alt="Scikit-Learn" />
+  <img src="https://shields.io" alt="FastAPI" />
+  <img src="https://shields.io" alt="Flask" />
+  <img src="https://shields.io" alt="Selenium" />
+  <img src="https://shields.io" alt="Git" />
+  <img src="https://shields.io" alt="Linux" />
+</p>
+
+---
+
+<h3 align="left">GitHub Stats:</h3>
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=musabkhanpy&show_icons=true&locale=en&layout=compact" alt="Top Languages" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=musabkhanpy&show_icons=true&locale=en" alt="GitHub Stats" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=musabkhanpy" alt="GitHub Streak" />
+</p>
