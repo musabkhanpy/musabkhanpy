@@ -1,76 +1,145 @@
-<h1 align="center">Hi 👋, I'm Musab Khan</h1>
-<h3 align="center">Data Scientist & ML Practitioner | Turning Complex Data into Actionable Insights</h3>
+# Hi 👋, I'm Musab Khan
 
-<p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=musabkhanpy" alt="musabkhanpy" />
-  </a>
-</p>
+### Data Scientist | Machine Learning Practitioner
 
-- 🔭 I’m currently building **End-to-End Machine Learning Pipelines, NLP Apps & Interactive BI Dashboards**
-- 🌱 I’m currently exploring **Deep Learning (Neural Networks, CNNs, RNNs & Transformers)**
-- 🧠 Strong foundation in **Machine Learning (Regression, Classification, Bagging, Boosting, PCA, Feature Engineering)** & **Mathematical Foundations (Probability, Statistics, Linear Algebra, Calculus)**
-- 💬 Ask me about **Python | OOP | SQL | Pandas | NumPy | Scikit-Learn | FastAPI | Power BI**
-- 📫 How to reach me: **musabkhan068cs@gmail.com**
-- ⚡ Fun fact: **I started teaching programming while still learning it—and ended up loving both!**
+Turning raw data into meaningful insights and building predictive Machine Learning models.
+
+- 🔭 Currently performing **Exploratory Data Analysis (EDA)**, building interactive **Power BI dashboards**, and training, evaluating & optimizing Machine Learning models.
+- 🧠 Strong foundation in **Machine Learning Algorithms, Feature Engineering, PCA, and Ensemble Learning**.
+- 📊 Mathematical foundations: **Probability, Statistics, Linear Algebra & Calculus**.
+- 💻 Working with **Python, OOP, SQL, Pandas, NumPy & Scikit-Learn**.
+- 🌱 Currently progressing towards **Deep Learning**, exploring Neural Networks, CNNs, RNNs & Transformers.
+- 📫 Email: **musabkhan068cs@gmail.com**
 
 ---
 
-<h3 align="left">Connect with me:</h3>
+### Connect With Me
+
 <p align="left">
-  <a href="https://www.linkedin.com/in/musab-khanpy/" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Musab Khan LinkedIn" height="30" width="40" />
+  <a href="https://www.linkedin.com/in/musab-khanpy/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="https://www.instagram.com/musabkhan207/" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Musab Khan Instagram" height="30" width="40" />
+  <a href="https://www.instagram.com/musabkhan207/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-</p>
-
----
-
-<h3 align="left">Tech Stack & Data Science Toolkit:</h3>
-
-**Languages & Databases**
-<p align="left">
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="SQL" />
-  <img src="https://shields.io" alt="MySQL" />
-  <img src="https://shields.io" alt="Oracle" />
-  <img src="https://shields.io" alt="C++" />
-  <img src="https://shields.io" alt="C" />
-</p>
-
-**Data Analysis, Visualization & BI**
-<p align="left">
-  <img src="https://shields.io" alt="Pandas" />
-  <img src="https://shields.io" alt="NumPy" />
-  <img src="https://shields.io" alt="Matplotlib" />
-  <img src="https://shields.io" alt="Seaborn" />
-  <img src="https://shields.io" alt="Plotly" />
-  <img src="https://shields.io" alt="Power BI" />
-</p>
-
-**Machine Learning, APIs & Tools**
-<p align="left">
-  <img src="https://shields.io" alt="Scikit-Learn" />
-  <img src="https://shields.io" alt="FastAPI" />
-  <img src="https://shields.io" alt="Flask" />
-  <img src="https://shields.io" alt="Selenium" />
-  <img src="https://shields.io" alt="Git" />
-  <img src="https://shields.io" alt="Linux" />
+  <a href="mailto:musabkhan068cs@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
 ---
 
-<h3 align="left">GitHub Stats:</h3>
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=musabkhanpy&show_icons=true&locale=en&layout=compact" alt="Top Languages" />
+### Technical Skills & Toolkit
+
+**1. Programming Languages & Databases**
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" />
 </p>
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=musabkhanpy&show_icons=true&locale=en" alt="GitHub Stats" />
+**2. Data Analysis & Exploratory Data Analysis (EDA)**
+
+- Data Understanding & Inspection
+- Univariate Analysis
+- Bivariate & Multivariate Analysis
+- Statistical Analysis
+- Data Visualization
+- Pattern & Correlation Analysis
+
+**Libraries:**
+
+<p>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" />
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" />
 </p>
 
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=musabkhanpy" alt="GitHub Streak" />
+**3. Feature Engineering**
+
+- **Feature Transformation**
+  - Missing Value Imputation
+  - Categorical Feature Encoding
+  - Outlier Detection & Treatment
+  - Feature Scaling
+- **Feature Construction**
+- **Feature Selection**
+- **Feature Extraction**
+- Principal Component Analysis (PCA)
+
+**4. Machine Learning Algorithms**
+
+**Regression**
+- Linear Regression
+- Gradient Descent
+
+**Classification**
+- Logistic Regression
+- Naive Bayes
+- K-Nearest Neighbors (KNN)
+- Support Vector Machine (SVM)
+- Decision Tree
+
+**Clustering**
+- K-Means Clustering
+
+**Ensemble Learning**
+- Bagging
+- Boosting
+- Gradient Boosting
+- XGBoost
+- LightGBM
+- CatBoost
+
+**Machine Learning Framework**
+
+<p>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square" />
+<img src="https://img.shields.io/badge/LightGBM-9ACD32?style=flat-square" />
+<img src="https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square" />
 </p>
+
+**5. Mathematical Foundations**
+
+- Probability
+- Statistics
+- Linear Algebra
+- Calculus
+
+**6. Business Intelligence & Data Visualization**
+
+<p>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" />
+</p>
+
+- Interactive Dashboards
+- Data-Driven Reporting
+- Business Insights & Visualization
+
+**7. APIs & Development Tools**
+
+<p>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+</p>
+
+---
+
+### Currently Exploring: Deep Learning 🌱
+
+- Artificial Neural Networks (ANN)
+- Convolutional Neural Networks (CNN)
+- Recurrent Neural Networks (RNN)
+- Transformers
+
+---
+
+*Analyze. Engineer. Train. Evaluate. Improve.*
